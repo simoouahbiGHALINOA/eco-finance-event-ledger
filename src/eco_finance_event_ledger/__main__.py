@@ -1,24 +1,28 @@
-"""Run a synthetic transaction ledger example."""
+"""Run a deterministic synthetic portfolio cash-activity example."""
 
-import gc
-import os
-from tempfile import mkstemp
+from __future__ import annotations
 
-from . import EcoFinanceEventLedgerStore
+from . import PortfolioEventLedger
 
 
 def main() -> None:
-    descriptor, database = mkstemp(suffix=".sqlite")
-    os.close(descriptor)
+    ledger = PortfolioEventLedger(":memory:")
     try:
-        store = EcoFinanceEventLedgerStore(database)
-        record = store.append({"kind": "transaction", "status": "active"})
+        record = ledger.append(
+            {
+                "event_id": "sample-001",
+                "portfolio_id": "sample-portfolio",
+                "event_type": "cash_credit",
+                "effective_date": "2026-05-04",
+                "currency": "USD",
+                "amount_minor": 25000,
+            }
+        )
+        print("Synthetic portfolio cash activity (minor currency units):")
         print(record)
-        print(f"verified={store.verify()}")
+        print(f"verified={ledger.verify()}")
     finally:
-        gc.collect()
-        if os.path.exists(database):
-            os.unlink(database)
+        ledger.close()
 
 
 if __name__ == "__main__":
