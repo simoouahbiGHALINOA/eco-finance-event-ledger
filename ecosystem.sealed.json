@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-finance-event-ledger",
+  "iv": "KKZMuiFbVOeZ8PtY",
+  "authTag": "Gu3yzzC_QJjvZQ9c-4bfVw",
+  "ciphertext": "KrN1mvgwzAZ1bOkEKrcE0iBDq4uK6DRSMvnSBQxMAKjDz6SGG_Y18sZE1DBTBC5tPonm00MOpT4hPnWs1vbw01iC3YVd7A58haCL5CGlYT4bxmkiJU6ip949IAbJb5sxa8OsoINMRQZZ1x4Ho7xWphvc7j1vk1JtfnJgthu5JfNL44hqNUX5tES7VmeC2uNTKT1amYIq2LxL7_x1WRGMbjkhExjtUjcqCnuNWkhaoq28FzEcQ6hwsp89inB_vd0s-dbVgMQeO8NOL7-gNhl0PRDavshgUqSrYxxSPGJQRbMPJakessL8o-mbMeOgqOXXt1d_PR52pRpFurEdEafE-duikB15eRxnW7jd9Qm45AIT5hq52pTHJxrFcbmtdFtMjif1hNTSwDpW8lYffZs5xCamlnkzHlOj5obvasVJtouZ7VQDNwqwbUYYUgs--LyPwolqEsy-YFifZPXFy-eUq5iNwMrdviQ501Wec3WEp-Cm9AeE3OBYfIxmijQ4H2CgFpNZKME4hl_tUM9HJ0OH2X0ezrvSGpO1hfTrEC8jrlcyZsVLO3k0drj1BW4GqjmH9MNPQ59UFtw0nY2Apz1GjB-IDuklVan_waG0vYlhJ58xofPONxC8kF08q9SFiyZM7bNhKXpcbLz8XHmCFvqceM3eXroywXuAKwmmkG8948pfYEE7ry34qQQ9Qi7t1yR9ehE8NahKytGJnogGSThePvcjjbv7cfjY259Zr54_exalU1e_RVpe64kQTJ_zWw",
+  "encryptedAt": "2026-12-11T07:19:43.128Z"
+}
